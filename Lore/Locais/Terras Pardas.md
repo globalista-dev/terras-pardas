@@ -1,4 +1,4 @@
-As Terras Pardas se situam na extremidade leste do continente de Amera. Eram governadas pela família Boromir, até a traição do Marquês Tarnis e o estabelecimento do [[Império Ameriano]]. Culturalmente, todos os descendentes de Boromir I são nomeados Boromir, se homens, e Boromira, se mulheres. No caso de casamentos, o cônjuge toma para si o mesmo esquema de nomes, assumindo a numeração adequada.
+As Terras Pardas se situam na extremidade oeste do continente de Amera. Eram governadas pela família Boromir, até a traição do Marquês Tarnis e o estabelecimento do [[Império Ameriano]]. Culturalmente, todos os descendentes de Boromir I são nomeados Boromir, se homens, e Boromira, se mulheres. No caso de casamentos, o cônjuge toma para si o mesmo esquema de nomes, assumindo a numeração adequada.
 
 #### Fundação
 Ver [[Fundação das Terras Pardas]]
