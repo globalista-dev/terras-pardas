@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Lore/Locais/Sylvandor.md",
+                "file": "Sessões/6ª Sessão.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,10 +21,28 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Sylvandor"
+              "title": "6ª Sessão"
+            }
+          },
+          {
+            "id": "5f0dc147a5de3f9f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Sessões/7ª Sessão.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "7ª Sessão"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -189,14 +207,16 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "f677ade93c72b5ab",
+  "active": "5f0dc147a5de3f9f",
   "lastOpenFiles": [
+    "Sessões/6ª Sessão.md",
+    "Sessões/7ª Sessão.md",
+    "Lore/Locais/Sylvandor.md",
     "Lore/Locais/Terras Pardas.md",
     "Lore/Locais/Bath'bathal.md",
     "Lore/Facções & Grupos/Nathrak.md",
     "Lore/Locais/Cidade de Latão.md",
     "Lore/Locais/Reino Humano de Arda.md",
-    "Sessões/6ª Sessão.md",
     "Imagens/Mapas/Mapa RPG - Segundo ato.png",
     "Lore/NPCs/Inimigos.md",
     "Imagens/Mapas/Mapa RPG - Antes de Boromir.png",
@@ -205,7 +225,6 @@
     "Imagens/Mapas/Mapa RPG - Segundo ato.pdn",
     "Imagens/Mapas/Mapa RPG - Antes de Boromir.pdn",
     "Imagens/Mapas",
-    "Lore/Locais/Sylvandor.md",
     "Imagens/Mapas/Mapa para Claude.png",
     "Lore/NPCs/Aliados.md",
     "Lore/Locais/Confederação Yi-Ti.md",
@@ -218,7 +237,6 @@
     "Imagens/Stats/oblitus_stats.png",
     "Imagens/Stats/veran_stats.png",
     "Imagens/Stats/Pasted image.png",
-    "Untitled.md",
     "Lore/Eventos/Fundação das Terras Pardas.md",
     "Lore/Eventos/A Grande Reunificação.md",
     "Lore/Facções & Grupos/Culto de Myrkul.md",
